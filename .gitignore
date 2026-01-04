@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Conda
+.conda/
+
+# Logs
+*.log
+
+# Generated artifacts (regenerate via scripts)
+/data/synthetic_data.json
+/data/results/*.json
+/plots/*.png
+
+# Model checkpoints (uncomment if you prefer not to commit weights)
+# /data/*.pth

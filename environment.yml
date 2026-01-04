@@ -1,0 +1,18 @@
+# environment.yml
+
+name: self-healing-als
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9 
+  - numpy
+  - pandas
+  - scipy
+  - pytorch=1.12.1
+  - pip
+  - pip:
+    - matplotlib
+    - jupyter
+    - networkx # Useful for complex graph models if needed later
